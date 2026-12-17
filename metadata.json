@@ -1,0 +1,6 @@
+{
+  "name": "Secret Clock",
+  "description": "A disguised Uzbekistan digital clock with a hidden pattern-locked media vault and private mini-apps.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

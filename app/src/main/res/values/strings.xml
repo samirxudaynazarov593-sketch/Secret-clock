@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">Secret Clock</string>
+    <string name="clock_alias_name">Clock</string>
+</resources>
